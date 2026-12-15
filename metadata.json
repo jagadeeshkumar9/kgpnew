@@ -1,0 +1,8 @@
+{
+  "name": "KGP Inovation · Unified IoT Console",
+  "description": "Unified IoT fleet console with live Google Maps device locations, real-time data sheet, automatic mains-to-battery failover, per-device telemetry, and power notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
